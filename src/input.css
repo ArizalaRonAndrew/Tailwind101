@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+.container{
+    @apply border-2 indent-px font-mono rounded bg-slate-400 p-4 hover:bg-slate-500/80 transform transition duration-300 hover:scale-105;
+}
+
+.placesDesign{
+    @apply shadow-2xl border-4 border-black bg-slate-500 p-4 rounded text-center w-75 h-25 md:h-15 md:w-40 transform transition duration-300 hover:scale-105 md:w-50 md:h-30 lg:w-60 lg:h-40 bg-cover bg-center ;
+}
